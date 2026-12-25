@@ -92,7 +92,7 @@
     "@graphql-codegen/typescript-operations": "catalog:",
     "@graphql-codegen/typescript-urql": "catalog:",
     "@graphql-typed-document-node/core": "catalog:",
-    "@next/bundle-analyzer": "16.4.1",
+    "@next/bundle-analyzer": "16.4.6",
     "@saleor/eslint-config-apps": "workspace:*",
     "@saleor/typescript-config-apps": "workspace:*",
     "@testing-library/dom": "10.4.0",
