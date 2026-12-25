@@ -70,7 +70,7 @@
     "modern-errors": "catalog:",
     "modern-errors-serialize": "catalog:",
     "monaco-editor": "0.57.0",
-    "mongodb": "^6.3.0",
+    "mongodb": "7.9.0",
     "neverthrow": "catalog:",
     "next": "catalog:",
     "nodemailer": "10.2.1",
